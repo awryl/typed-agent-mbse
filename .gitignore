@@ -1,0 +1,23 @@
+# Isolated agent Git worktrees
+worktrees/
+../worktrees/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Generated diagrams & temporary proof witnesses
+docs/*.svg
+docs/*.png
+*.smt2.tmp
+states/
