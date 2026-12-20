@@ -1,0 +1,13 @@
+# Decoupled mapping table between abstract capability profiles and concrete LLM endpoints.
+
+[profiles.FastSynthesizer]
+description = "Fast synthesis of SysML terms and structured extraction"
+default_model = "fast-tier-default"
+
+[profiles.DeepReasoner]
+description = "Formalization of contracts, invariants, and proof obligations"
+default_model = "reasoning-tier-default"
+
+[profiles.FormalAuditor]
+description = "Analysis of localized counterexamples and refinement auditing"
+default_model = "reasoning-tier-default"

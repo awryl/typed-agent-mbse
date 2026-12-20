@@ -1,0 +1,4 @@
+Token Bucket Rate Limiter Controller:
+- Maximum bucket capacity: maxTokens > 0.
+- The current token count (tokens) must never be negative nor exceed maxTokens (0 <= tokens <= maxTokens).
+- Upon each request consuming cost > 0 tokens: if tokens >= cost, the request is granted and tokens becomes tokens - cost; otherwise the request is rejected and tokens remains unchanged.
