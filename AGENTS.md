@@ -1,4 +1,4 @@
-# SYSTEM BOOTSTRAP — TYPED-AGENT-MBSE (STABILIZED CORE V4)
+# SYSTEM BOOTSTRAP — TYPED-AGENT-MBSE
 
 ## 1. Ontological & Execution Principles
 1. **Flat Ontology:** Every artifact is a flat `ArtifactTerm` with no nominal hierarchy. The distinction between specification and implementation is strictly its position within a `TypingJudgment`.
