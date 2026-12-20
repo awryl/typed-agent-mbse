@@ -1,7 +1,5 @@
 # typed-agent-mbse
 
-> **Status:** `v0.1.0-spec` — Formal SysML v2 meta-model, Git governance contracts, and reference domain example stabilized. Automated CLI runner harness is on the roadmap.
-
 A **Model-First, Proof-by-Construction** software engineering factory built entirely on **SysML v2**. Instead of letting AI agents exchange ambiguous natural language or generate unverified code, every artifact—requirements, contracts, state machines, inter-agent work packages, and refinement edges—is modeled as a typed, verifiable SysML v2 term under strict Git governance.
 
 ---
