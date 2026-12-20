@@ -17,7 +17,7 @@ npm install -g sysml-validate sysml-diagram
 sysml-validate meta/ runtime/ domain/
 ```
 
-### Generate Visual Diagrams (Optional, for Human Inspection)
+### Generate Visual Diagrams
 ```bash
 sysml-diagram domain/contracts.sysml -o docs/contracts.svg
 ```
